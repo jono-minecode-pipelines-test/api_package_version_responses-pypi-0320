@@ -1,0 +1,100 @@
+{
+    "info": {
+        "author": "Aryan Kakkar",
+        "author_email": "aryan10767@gmail.com",
+        "bugtrack_url": null,
+        "classifiers": [
+            "License :: OSI Approved :: MIT License",
+            "Operating System :: OS Independent",
+            "Programming Language :: Python :: 3"
+        ],
+        "description": "# TOPSIS Implementation\n\n## Overview\nThis Python package provides a straightforward implementation of the TOPSIS (Technique for Order of Preference by Similarity to Ideal Solution) method for multi-criteria decision-making. With this tool, you can rank alternatives based on multiple criteria using weights and impacts for each criterion.\n\n## Features\n- Easy-to-use command-line interface.\n- Supports customizable weights and impacts for criteria.\n- Outputs a ranked list of alternatives with TOPSIS scores.\n- Handles CSV input and output for seamless integration with data workflows.\n\n\n## Usage\n\n### Command-Line Interface\n\nTo execute TOPSIS, use the following command:\n\n```bash\npython topsis.py <input_file> <weights> <impacts> <output_file>\n```\n\n### Arguments\n- `<input_file>`: Path to the CSV file containing the input data. The first column should contain alternative names, and subsequent columns should contain numerical criteria values.\n- `<weights>`: Comma-separated weights for each criterion (e.g., `1,2,3`).\n- `<impacts>`: Comma-separated impacts for each criterion (`+` for benefit criteria, `-` for cost criteria, e.g., `+, -, +`).\n- `<output_file>`: Path to the CSV file where the results will be saved.\n\n### Example\n\nSuppose you have the following input file (`data.csv`):\n\n| Alternative | Criterion 1 | Criterion 2 | Criterion 3 |\n|-------------|-------------|-------------|-------------|\n| A1          | 250         | 16          | 12          |\n| A2          | 200         | 20          | 8           |\n| A3          | 300         | 12          | 15          |\n| A4          | 275         | 14          | 10          |\n\nTo rank the alternatives with weights `1,1,1` and impacts `+, +, -`, run:\n\n```bash\npython topsis.py data.csv 1,1,1 +,+,- results.csv\n```\n\nThe output (`results.csv`) will include the TOPSIS scores and ranks:\n\n| Alternative | Criterion 1 | Criterion 2 | Criterion 3 | Topsis Score | Rank |\n|-------------|-------------|-------------|-------------|--------------|------|\n| A1          | 250         | 16          | 12          | 0.6547       | 2    |\n| A2          | 200         | 20          | 8           | 0.3001       | 4    |\n| A3          | 300         | 12          | 15          | 0.8234       | 1    |\n| A4          | 275         | 14          | 10          | 0.4921       | 3    |\n\n## Input File Requirements\n- The input file must be a CSV with at least three columns.\n- The first column should contain the names of the alternatives.\n- The remaining columns should contain numerical values for criteria.\n\n## Output File\nThe output file will contain the original data along with two additional columns:\n- `Topsis Score`: The calculated TOPSIS score for each alternative.\n- `Rank`: The rank of each alternative based on the TOPSIS score (1 = best).\n\n## Error Handling\nThe package validates inputs and raises errors for:\n- Input files with fewer than three columns.\n- Mismatched lengths of weights or impacts compared to the criteria.\n- Invalid impact values (must be `+` or `-`).\n\n## License\nThis project is licensed under the MIT License. See the LICENSE file for details.\n\n## Contributing\nContributions are welcome! Feel free to open an issue or submit a pull request.\n\n## Contact\nFor questions or feedback, please contact [aryan10767@gmail.com.com].\n\n",
+        "description_content_type": "text/markdown",
+        "docs_url": null,
+        "download_url": null,
+        "downloads": {
+            "last_day": -1,
+            "last_month": -1,
+            "last_week": -1
+        },
+        "dynamic": null,
+        "home_page": null,
+        "keywords": null,
+        "license": null,
+        "license_expression": null,
+        "license_files": null,
+        "maintainer": null,
+        "maintainer_email": null,
+        "name": "102203148-topsis",
+        "package_url": "https://pypi.org/project/102203148-topsis/",
+        "platform": null,
+        "project_url": "https://pypi.org/project/102203148-topsis/",
+        "project_urls": null,
+        "provides_extra": null,
+        "release_url": "https://pypi.org/project/102203148-topsis/1.0.0/",
+        "requires_dist": [
+            "pandas",
+            "numpy"
+        ],
+        "requires_python": ">=3.6",
+        "summary": "A Python package for multi-criteria decision-making using the TOPSIS method.",
+        "version": "1.0.0",
+        "yanked": false,
+        "yanked_reason": null
+    },
+    "last_serial": 27024883,
+    "ownership": {
+        "organization": null,
+        "roles": [
+            {
+                "role": "Owner",
+                "user": "kakkararyan"
+            }
+        ]
+    },
+    "urls": [
+        {
+            "comment_text": "",
+            "digests": {
+                "blake2b_256": "2ce9bebf1a2dad22c25ca24e5e3bad7a3697bb4676f031ce7192a61a57dcd723",
+                "md5": "48260e627587954874f4bd633c61cdff",
+                "sha256": "5ec818ebe1ed501b328ad74df18c4dcbe4466a7ff23b37cecc5ae2eaf15479c9"
+            },
+            "downloads": -1,
+            "filename": "102203148_topsis-1.0.0-py3-none-any.whl",
+            "has_sig": false,
+            "md5_digest": "48260e627587954874f4bd633c61cdff",
+            "packagetype": "bdist_wheel",
+            "python_version": "py3",
+            "requires_python": ">=3.6",
+            "size": 4117,
+            "upload_time": "2025-01-19T16:00:44",
+            "upload_time_iso_8601": "2025-01-19T16:00:44.273487Z",
+            "url": "https://files.pythonhosted.org/packages/2c/e9/bebf1a2dad22c25ca24e5e3bad7a3697bb4676f031ce7192a61a57dcd723/102203148_topsis-1.0.0-py3-none-any.whl",
+            "yanked": false,
+            "yanked_reason": null
+        },
+        {
+            "comment_text": "",
+            "digests": {
+                "blake2b_256": "140f82de017beb9411e699da72e0674b7b7caeeefe1a0442b10d474cd1c19f27",
+                "md5": "f7b9c6edd83c4586ed30e7404c1807b3",
+                "sha256": "31ef96d1992068feed8e409ba3eb7d67df2e516ccf8dbe3433da955153da713e"
+            },
+            "downloads": -1,
+            "filename": "102203148_topsis-1.0.0.tar.gz",
+            "has_sig": false,
+            "md5_digest": "f7b9c6edd83c4586ed30e7404c1807b3",
+            "packagetype": "sdist",
+            "python_version": "source",
+            "requires_python": ">=3.6",
+            "size": 3703,
+            "upload_time": "2025-01-19T16:00:45",
+            "upload_time_iso_8601": "2025-01-19T16:00:45.878248Z",
+            "url": "https://files.pythonhosted.org/packages/14/0f/82de017beb9411e699da72e0674b7b7caeeefe1a0442b10d474cd1c19f27/102203148_topsis-1.0.0.tar.gz",
+            "yanked": false,
+            "yanked_reason": null
+        }
+    ],
+    "vulnerabilities": []
+}
