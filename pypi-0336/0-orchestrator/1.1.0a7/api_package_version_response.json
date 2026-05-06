@@ -1,0 +1,98 @@
+{
+    "info": {
+        "author": "Christophe de Carvalho",
+        "author_email": "christophe@gig.tech",
+        "bugtrack_url": null,
+        "classifiers": [],
+        "description": "# Python Client\n\nO-orchestrator is the Python client used to talk to [Zero-OS 0 Rest API](../README.md)\n\n## Install\n\n```bash\npip install 0-orchestrator\n```\n\n## How to use\n\n```python\nIn [9]: from zeroos.orchestrator import  client\n\nIn [10]: c = client.Client('http://192.168.193.212:8080')\n\nIn [11]: c.api.nodes.ListNodes().json()\nOut[11]:\n[{'hostname': '', 'id': '2c600cbc2545', 'status': 'running'},\n {'hostname': '', 'id': '2c600ccd2ae9', 'status': 'running'},\n {'hostname': '', 'id': '0cc47a3b3d6a', 'status': 'running'},\n {'hostname': '', 'id': '2c600ccd2ad1', 'status': 'running'},\n {'hostname': '', 'id': '2c600cbc23bc', 'status': 'running'}]\n```\n\n## To update the client from the RAML file\n\n```shell\ngo-raml client -l python --ramlfile raml/api.raml --dir pyclient/zeroos/orchestrator/client\n```\n\n\n",
+        "description_content_type": null,
+        "docs_url": null,
+        "download_url": "",
+        "downloads": {
+            "last_day": -1,
+            "last_month": -1,
+            "last_week": -1
+        },
+        "dynamic": null,
+        "home_page": "https://github.com/g8os/grid",
+        "keywords": "",
+        "license": "Apache 2.0",
+        "license_expression": null,
+        "license_files": null,
+        "maintainer": "",
+        "maintainer_email": "",
+        "name": "0-orchestrator",
+        "package_url": "https://pypi.org/project/0-orchestrator/",
+        "platform": "",
+        "project_url": "https://pypi.org/project/0-orchestrator/",
+        "project_urls": {
+            "Homepage": "https://github.com/g8os/grid"
+        },
+        "provides_extra": null,
+        "release_url": "https://pypi.org/project/0-orchestrator/1.1.0a7/",
+        "requires_dist": [
+            "Jinja2",
+            "python-dateutil"
+        ],
+        "requires_python": "",
+        "summary": "Zero-OS Orchestrator",
+        "version": "1.1.0a7",
+        "yanked": false,
+        "yanked_reason": null
+    },
+    "last_serial": 3242047,
+    "ownership": {
+        "organization": null,
+        "roles": [
+            {
+                "role": "Owner",
+                "user": "zaibon"
+            }
+        ]
+    },
+    "urls": [
+        {
+            "comment_text": "",
+            "digests": {
+                "blake2b_256": "ebae8c0ce308eaed5419cc1e5b097e635c2f0d19fe94a71310e325413a58671a",
+                "md5": "8df9a30a84ffa8da2cdcd0f90087291d",
+                "sha256": "b09acf91c50222fc64664095684c5945a8a3f9ed275739d713d4b01c8ae43746"
+            },
+            "downloads": -1,
+            "filename": "0_orchestrator-1.1.0a7-py3-none-any.whl",
+            "has_sig": false,
+            "md5_digest": "8df9a30a84ffa8da2cdcd0f90087291d",
+            "packagetype": "bdist_wheel",
+            "python_version": "py3",
+            "requires_python": null,
+            "size": 148702,
+            "upload_time": "2017-08-09T15:36:54",
+            "upload_time_iso_8601": "2017-08-09T15:36:54.600062Z",
+            "url": "https://files.pythonhosted.org/packages/eb/ae/8c0ce308eaed5419cc1e5b097e635c2f0d19fe94a71310e325413a58671a/0_orchestrator-1.1.0a7-py3-none-any.whl",
+            "yanked": false,
+            "yanked_reason": null
+        },
+        {
+            "comment_text": "",
+            "digests": {
+                "blake2b_256": "f792d10e965ef66b41fdad63a44899a7cb6084eaff81eb35de275ee48f10b9d5",
+                "md5": "4177117b59fce270892605c15e8715e4",
+                "sha256": "2cfc80c8589f2f622db351c2aaf49136d3125318304463e9a127ad68902b9262"
+            },
+            "downloads": -1,
+            "filename": "0-orchestrator-1.1.0a7.tar.gz",
+            "has_sig": false,
+            "md5_digest": "4177117b59fce270892605c15e8715e4",
+            "packagetype": "sdist",
+            "python_version": "source",
+            "requires_python": null,
+            "size": 55821,
+            "upload_time": "2017-08-09T15:36:56",
+            "upload_time_iso_8601": "2017-08-09T15:36:56.069251Z",
+            "url": "https://files.pythonhosted.org/packages/f7/92/d10e965ef66b41fdad63a44899a7cb6084eaff81eb35de275ee48f10b9d5/0-orchestrator-1.1.0a7.tar.gz",
+            "yanked": false,
+            "yanked_reason": null
+        }
+    ],
+    "vulnerabilities": []
+}
