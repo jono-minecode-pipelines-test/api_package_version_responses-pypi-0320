@@ -1,0 +1,135 @@
+{
+    "info": {
+        "author": "F. Eugene Aumson",
+        "author_email": "feuGeneA@users.noreply.github.com",
+        "bugtrack_url": null,
+        "classifiers": [
+            "Development Status :: 2 - Pre-Alpha",
+            "Intended Audience :: Developers",
+            "Intended Audience :: Financial and Insurance Industry",
+            "License :: OSI Approved :: Apache Software License",
+            "Natural Language :: English",
+            "Operating System :: OS Independent",
+            "Programming Language :: Python",
+            "Programming Language :: Python :: 3 :: Only",
+            "Programming Language :: Python :: 3.6",
+            "Programming Language :: Python :: 3.7",
+            "Topic :: Internet :: WWW/HTTP",
+            "Topic :: Office/Business :: Financial",
+            "Topic :: Other/Nonlisted Topic",
+            "Topic :: Security :: Cryptography",
+            "Topic :: Software Development :: Libraries",
+            "Topic :: Utilities"
+        ],
+        "description": "## 0x-contract-wrappers\n\n0x contract wrappers for those developing on top of 0x protocol.\n\nRead the [documentation](http://0x-contract-wrappers-py.s3-website-us-east-1.amazonaws.com/)\n\n## Installing\n\n```bash\npip install 0x-contract-wrappers\n```\n\n## Contributing\n\nWe welcome improvements and fixes from the wider community! To report bugs within this package, please create an issue in this repository.\n\nPlease read our [contribution guidelines](../../CONTRIBUTING.md) before getting started.\n\n### Install Code and Dependencies\n\nThis package contains code generated via npm package @0x/abi-gen. Preparing this package for development or installation requires running `./setup.py pre_install`, which will invoke abi-gen to write the files to the src hierarchy. It expects to find abi-gen and the contract artifacts at the relative directory locations in the monorepo.\n\nAfter code generation, ensure that you have installed Python >=3.6 and Docker, and then:\n\n```bash\npip install -e .[dev]\n```\n\n### Test\n\nTests depend on a running ganache instance and with the 0x contracts deployed in it. For convenience, a docker container is provided that has ganache-cli and a snapshot containing the necessary contracts. A shortcut is provided to run that docker container: `./setup.py ganache`. With that running, the tests can be run with `./setup.py test`.\n\n### Clean\n\n`./setup.py clean --all`\n\n### Lint\n\n`./setup.py lint`\n\n### Build Documentation\n\n`./setup.py build_sphinx`\n\n### More\n\nSee `./setup.py --help-commands` for more info.\n\n\n",
+        "description_content_type": "text/markdown",
+        "docs_url": null,
+        "download_url": "",
+        "downloads": {
+            "last_day": -1,
+            "last_month": -1,
+            "last_week": -1
+        },
+        "dynamic": null,
+        "home_page": "https://github.com/0xproject/0x-monorepo/tree/development/python-packages/contract_wrappers",
+        "keywords": "ethereum cryptocurrency 0x decentralized blockchain dex exchange",
+        "license": "Apache 2.0",
+        "license_expression": null,
+        "license_files": null,
+        "maintainer": "",
+        "maintainer_email": "",
+        "name": "0x-contract-wrappers",
+        "package_url": "https://pypi.org/project/0x-contract-wrappers/",
+        "platform": "",
+        "project_url": "https://pypi.org/project/0x-contract-wrappers/",
+        "project_urls": {
+            "Homepage": "https://github.com/0xproject/0x-monorepo/tree/development/python-packages/contract_wrappers"
+        },
+        "provides_extra": null,
+        "release_url": "https://pypi.org/project/0x-contract-wrappers/2.0.0.dev4/",
+        "requires_dist": [
+            "0x-contract-addresses (==3.0.0.dev0)",
+            "0x-contract-artifacts (==3.0.0.dev1)",
+            "0x-json-schemas (==2.1.0.dev0)",
+            "0x-order-utils (==4.0.0.dev3)",
+            "web3",
+            "attrs",
+            "eth-utils",
+            "mypy-extensions",
+            "bandit ; extra == 'dev'",
+            "black ; extra == 'dev'",
+            "coverage ; extra == 'dev'",
+            "coveralls ; extra == 'dev'",
+            "mypy ; extra == 'dev'",
+            "mypy-extensions ; extra == 'dev'",
+            "pycodestyle ; extra == 'dev'",
+            "pydocstyle ; extra == 'dev'",
+            "pylint ; extra == 'dev'",
+            "pytest ; extra == 'dev'",
+            "sphinx ; extra == 'dev'",
+            "sphinx-autodoc-typehints ; extra == 'dev'",
+            "tox ; extra == 'dev'",
+            "twine ; extra == 'dev'"
+        ],
+        "requires_python": ">=3.6, <4",
+        "summary": "Python wrappers for 0x smart contracts",
+        "version": "2.0.0.dev4",
+        "yanked": false,
+        "yanked_reason": null
+    },
+    "last_serial": 6238020,
+    "ownership": {
+        "organization": null,
+        "roles": [
+            {
+                "role": "Owner",
+                "user": "feuGeneA"
+            }
+        ]
+    },
+    "urls": [
+        {
+            "comment_text": "",
+            "digests": {
+                "blake2b_256": "297d4c71366a8eab2298a07191d25506a0cfcee741226e60ebd39edebc407f7b",
+                "md5": "b4391d43fbc7c84bc56fc4c867498499",
+                "sha256": "1889e24f82aeb23c309f23e36e0e47b69e954adad655f21a45d7acd070cf91d2"
+            },
+            "downloads": -1,
+            "filename": "0x_contract_wrappers-2.0.0.dev4-py3-none-any.whl",
+            "has_sig": false,
+            "md5_digest": "b4391d43fbc7c84bc56fc4c867498499",
+            "packagetype": "bdist_wheel",
+            "python_version": "py3",
+            "requires_python": ">=3.6, <4",
+            "size": 126092,
+            "upload_time": "2019-10-29T00:49:39",
+            "upload_time_iso_8601": "2019-10-29T00:49:39.552156Z",
+            "url": "https://files.pythonhosted.org/packages/29/7d/4c71366a8eab2298a07191d25506a0cfcee741226e60ebd39edebc407f7b/0x_contract_wrappers-2.0.0.dev4-py3-none-any.whl",
+            "yanked": false,
+            "yanked_reason": null
+        },
+        {
+            "comment_text": "",
+            "digests": {
+                "blake2b_256": "73c6a5e3f0f19ac4dd87ebbb235527ff40d3f7be362836a6f401c2d5900fed5f",
+                "md5": "3b473cbfc7018a0dca3f84faeb4ed287",
+                "sha256": "7d7391233cbdc520b82bce1b74db539db649e0caab0aa38d92ba31d420992a85"
+            },
+            "downloads": -1,
+            "filename": "0x-contract-wrappers-2.0.0.dev4.tar.gz",
+            "has_sig": false,
+            "md5_digest": "3b473cbfc7018a0dca3f84faeb4ed287",
+            "packagetype": "sdist",
+            "python_version": "source",
+            "requires_python": ">=3.6, <4",
+            "size": 93906,
+            "upload_time": "2019-10-29T00:49:41",
+            "upload_time_iso_8601": "2019-10-29T00:49:41.616091Z",
+            "url": "https://files.pythonhosted.org/packages/73/c6/a5e3f0f19ac4dd87ebbb235527ff40d3f7be362836a6f401c2d5900fed5f/0x-contract-wrappers-2.0.0.dev4.tar.gz",
+            "yanked": false,
+            "yanked_reason": null
+        }
+    ],
+    "vulnerabilities": []
+}
